@@ -65,6 +65,7 @@ class Clase extends State<Acceso>{
                   Text("Bienvenido $d \ny su password: $p")
                 ],
               ),
+              
             ),
           ),
           ),
